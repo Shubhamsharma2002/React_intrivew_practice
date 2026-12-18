@@ -1,16 +1,31 @@
-# React + Vite
+# Local Storage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Persisting React state in the browser so data survives a page refresh.
 
-Currently, two official plugins are available:
+## Features
+- Save data to `localStorage`
+- Load saved data when the app starts
+- Update storage whenever state changes
+- Clear stored data
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Concepts covered
+- `localStorage.setItem / getItem / removeItem`
+- `JSON.stringify` and `JSON.parse`
+- `useEffect` with a dependency array to sync state and storage
+- Lazy initial state: `useState(() => ...)`
+- Safe parsing (handling `null` / invalid JSON)
 
-## React Compiler
+## How to run
+```bash
+npm install
+npm run dev   # or npm start
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Interview questions this covers
+- localStorage vs sessionStorage vs cookies?
+- Why stringify before storing?
+- Why use lazy initialization for state?
+- What are the size limits and security concerns? (never store sensitive tokens carelessly)
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Component split
+Reusable custom hook idea: `useLocalStorage(key, initialValue)`

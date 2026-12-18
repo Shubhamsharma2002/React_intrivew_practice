@@ -1,16 +1,25 @@
-# React + Vite
+# Create First Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+First step of React revision: creating and using components.
 
-Currently, two official plugins are available:
+## Concepts covered
+- Functional components
+- JSX rules (single parent, `className`, `{}` expressions)
+- Props passing and destructuring
+- Reusing a component multiple times
+- Default props / children
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## How to run
+```bash
+npm install
+npm run dev   # or npm start
+```
 
-## React Compiler
+## Interview questions this covers
+- What is JSX and how does it get compiled?
+- Props vs state?
+- Why must component names start with a capital letter?
+- Can a child modify props it receives?
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Structure
+- Logic first written in `App.js`, then split into separate component files.

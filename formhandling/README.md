@@ -1,16 +1,31 @@
-# React + Vite
+# Form Handling
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Practice for handling forms the React way.
 
-Currently, two official plugins are available:
+## Features
+- Controlled inputs (text, email, password, select, checkbox, radio)
+- Single state object for multiple fields
+- Validation with error messages
+- Submit handling with `preventDefault`
+- Reset form after submit
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Concepts covered
+- Controlled vs uncontrolled components
+- One generic `handleChange` using `name` and `e.target`
+- Computed property names: `[e.target.name]: e.target.value`
+- Validation on change / blur / submit
 
-## React Compiler
+## How to run
+```bash
+npm install
+npm run dev   # or npm start
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Interview questions this covers
+- Controlled vs uncontrolled components?
+- How do you handle many inputs with one handler?
+- Where do you validate: on change or on submit?
+- Why `e.preventDefault()`?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Component split
+`App` -> `Form`, `InputField`

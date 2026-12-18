@@ -1,16 +1,31 @@
-# React + Vite
+# Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small notes application combining state, forms and persistence.
 
-Currently, two official plugins are available:
+## Features
+- Create a note (title + content)
+- Edit and delete notes
+- Notes saved in `localStorage`
+- (Optional) search notes by title
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Concepts covered
+- CRUD with `useState`
+- `useEffect` for persistence
+- Unique ids for items
+- Props and callbacks between components
+- Search / filter derived from state (no extra state needed)
 
-## React Compiler
+## How to run
+```bash
+npm install
+npm run dev   # or npm start
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Interview questions this covers
+- How do you generate unique ids?
+- What is derived state and why avoid duplicating it?
+- How do you structure state for a list of objects?
+- Lifting state up vs keeping state local?
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Component split
+`App` -> `NoteForm`, `NoteList`, `NoteCard`, `SearchBar`
