@@ -9,6 +9,8 @@ Each project is built in two stages:
 1. **Stage 1:** all logic written in `App.js` to focus on the concept itself.
 2. **Stage 2:** the code is refactored into reusable components (clean structure, props, separation of concerns).
 
+
+
 ## Projects
 
 | Folder | Concept practiced |
@@ -20,6 +22,8 @@ Each project is built in two stages:
 | `notesapp` | CRUD + localStorage, component design |
 | `apicalling` | fetch/axios, useEffect, loading and error states |
 | `pagination` | Slicing data, page state, derived values |
+
+
 
 ## Run any project
 
