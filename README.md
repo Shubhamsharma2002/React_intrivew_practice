@@ -2,7 +2,11 @@
 
 A collection of small React projects built to revise core concepts and practice the problem types commonly asked in frontend / MERN interviews.
 
+
+
 ## Approach
+
+
 
 Each project is built in two stages:
 
